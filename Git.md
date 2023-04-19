@@ -20,3 +20,4 @@ Concludi Ticket
 * seleziona inolra pull request e aspetti l'approvazione
 
 
+npm start
